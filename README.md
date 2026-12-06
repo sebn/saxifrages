@@ -4,6 +4,8 @@ Transcriptions & arrangements for the Saxifrages band:
   [PDF](https://github.com/sebn/saxifrages/releases/download/main/Fabrice-Binoit-Dancing-Sax.pdf)
 - Gallowstreet, « Asterix »:
   [PDF](https://github.com/sebn/saxifrages/releases/download/main/Gallowstreet-Asterix.pdf)
+- Lucky Chops, « Coco »:
+  [PDF](https://github.com/sebn/saxifrages/releases/download/main/Lucky-Chops-Coco.pdf)
 - Lucky Chops, « Kyle n' Paul »:
   [PDF](https://github.com/sebn/saxifrages/releases/download/main/Lucky-Chops-Kyle-n-Paul.pdf)
 - Lucky Chops, « Mo' Momo! »:
